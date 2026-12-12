@@ -19,9 +19,9 @@ jobs:
           rm -rf "$RUNNER_TEMP/tpl/.git" "$RUNNER_TEMP/tpl/src"
           cp -r src "$RUNNER_TEMP/tpl/src"
           cd "$RUNNER_TEMP/tpl"
-          sed -i 's/^minecraft_version=.*/minecraft_version=26.2/' gradle.properties
+          sed -i 's/^minecraft_version=.*/minecraft_version=26.4/' gradle.properties
           sed -i 's/^loader_version=.*/loader_version=0.20.1/' gradle.properties
-          sed -i 's/^fabric_version=.*/fabric_version=0.161.0+26.2/' gradle.properties
+          sed -i 's/^fabric_version=.*/fabric_version=0.169.3+26.4/' gradle.properties
           sed -i 's/^mod_version=.*/mod_version=1.0.0/' gradle.properties
           sed -i 's/^archives_base_name=.*/archives_base_name=auto-shield/' gradle.properties
           cat gradle.properties
@@ -39,4 +39,3 @@ jobs:
           path: |
             ${{ runner.temp }}/tpl/build/libs/*.jar
             !${{ runner.temp }}/tpl/build/libs/*-sources.jar
-            
