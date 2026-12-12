@@ -51,7 +51,7 @@ public class AutoShieldClient implements ClientModInitializer {
         KeyMapping.Category category =
                 KeyMapping.Category.register(Identifier.fromNamespaceAndPath(ID, "category"));
         toggleKey = KeyMappingHelper.registerKeyMapping(
-                new KeyMapping("key.autoshield.toggle", InputConstants.Type.KEYSYM, 72, category)); // H
+                new KeyMapping("key.autoshield.toggle", InputConstants.Type.KEYBOARD, 72, category)); // H
         ClientTickEvents.END_CLIENT_TICK.register(this::tick);
     }
 
